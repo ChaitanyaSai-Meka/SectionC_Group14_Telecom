@@ -7,7 +7,7 @@ This project analyzes customer churn in a telecommunications company to identify
 
 - **Total Customers Analyzed:** 7,043  
 - **Current Churn Rate:** 26.5%  
-- **Estimated Revenue at Risk:** ~$137,000 per month  
+- **Estimated Revenue at Risk:** 137,000 per month  
 - **Primary Goal:** Reduce churn through targeted, data-backed retention strategies
 
 ![Dashboard Screenshot](./images/dashboard.png)
