@@ -49,8 +49,8 @@ Build a strategic churn intelligence framework that answers:
 | `InternetService` | Internet service type (`DSL`, `Fiber optic`, `No`) | Categorical |
 | `Contract` | Contract type (`Month-to-month`, `One year`, `Two year`) | Categorical |
 | `PaymentMethod` | Billing payment mode (e.g., `Electronic check`) | Categorical |
-| `MonthlyCharges` | Monthly billed amount (USD) | Float |
-| `TotalCharges` | Total billed amount since onboarding (USD) | Float |
+| `MonthlyCharges` | Monthly billed amount | Float |
+| `TotalCharges` | Total billed amount since onboarding | Float |
 | `Churn` | Customer churn status (`Yes`/`No`) | Binary Categorical |
 
 ## Data Cleaning Notes
