@@ -31,7 +31,10 @@ Build a strategic churn intelligence framework that answers:
   - **Executive Scorecard:** High-level churn KPIs and business impact
   - **Operational View:** Segment-level churn behavior for action planning
 
-## Key Insights
+## Key Insights & Statistics
+- **Dataset Size:** 7,043 customer records
+- **Overall Churn Rate:** 26.5%
+- **Estimated Revenue at Risk:** ~$137,000/month
 - **Contract Type Risk:** Month-to-month contracts account for **88% of total churn**.
 - **Payment Behavior Risk:** Electronic Check users contribute **57% of churn**.
 - **Demographic Risk:** Senior Citizens churn at **~2x the rate** of non-senior customers.
@@ -50,6 +53,12 @@ Build a strategic churn intelligence framework that answers:
 | `TotalCharges` | Total billed amount since onboarding (USD) | Float |
 | `Churn` | Customer churn status (`Yes`/`No`) | Binary Categorical |
 
+## Data Cleaning Notes
+- `TotalCharges` may require numeric type conversion during preprocessing.
+- Validate blank or whitespace values before running aggregations.
+- Ensure consistent category labels in `PaymentMethod` and `Contract`.
+- Confirm `Churn` is standardized to `Yes` / `No` for dashboard filters.
+
 ## Strategic Recommendations
 1. **Lock-In Contract Strategy**
    - Offer targeted migration campaigns from month-to-month to 1-year/2-year plans.
@@ -67,11 +76,14 @@ Build a strategic churn intelligence framework that answers:
    - Track weekly churn risk across contract type, payment method, and tenure cohorts.
    - Set intervention triggers in the Operational View dashboard for rapid response.
 
-## Dashboard Outputs
+## Dashboard Summaries
 - **Executive Scorecard**
   - Churn rate, revenue-at-risk, segment contribution, and monthly trendlines
 - **Operational View**
   - Drill-down by contract, payment method, demographics, and service usage
+
+## Dataset Analysis Screenshots
+![Dashboard Screenshot](./images/dashboard.png)
 
 ## Business Impact
 This analysis provides a decision-ready framework to reduce churn and protect recurring revenue.  
