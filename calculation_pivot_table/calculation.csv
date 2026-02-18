@@ -1,0 +1,35 @@
+,,,,,,,,,
+,,,,,,,,,
+,PIVOT Tables,,,,,,,KPI / summary,
+,,,,,,,,,
+COUNTA of customerID,Churn,,,,,,,Total Customers,7043
+Contract,0,1,,,,,,Churned Customers,1869
+Month-to-month,2220,1655,,,,,,Churn Rate %,26.54%
+One year,1307,166,,,,,,Avg Tenure,31.29
+Two year,1647,48,,,,,,Avg Tenure (Churn=Yes),22.44
+,,,,,,,,Avg Tenure (Churn=No),34.48
+,,,,,,,,Monthly Revenue (All),"₹465,434.90"
+,,,,,,,,Monthly Revenue from Churned,"₹137,498.55"
+,,,,,,,,,
+Churn,AVERAGE of tenure,SUM of MonthlyCharges,COUNTA of customerID,,,,,TOTAL CUSTOMERS,
+1,22.44,"₹137,498.55",1869,,,,,,
+0,34.48,"₹327,936.35",5174,,,,,7043,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,       Churned Customers,
+,,,,,,,,,
+,,,,,,,,1869,
+Churn by Internet Service”,Churn,,,,,,,,
+InternetService,0,1,,Churn,SUM of MonthlyCharges,,,Churn Rate %,
+DSL,1681,401,,0,"₹327,936.35",,,26.54%,
+Fiber optic,1556,1104,,1,"₹137,498.55",,,,
+No,1202,99,,,,,,Avg Tenure,
+Unknown,735,265,,,,,,31.29,
+,,,,,,,,,
+,,,,,,,,Monthly Revenue (All),
+COUNTA of customerID,Churn,,,Dictionary,,,,"₹465,434.90",
+PaymentMethod,0,1,,0,NO,,,,
+Bank transfer (automatic),1286,258,,1,YES,,,,
+Credit card (automatic),1290,232,,,,,,,
+Electronic check,1294,1071,,,,,,,
+Mailed check,1304,308,,,,,,,
